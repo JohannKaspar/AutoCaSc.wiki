@@ -1,4 +1,4 @@
-__What inheritance options are available?__  
+## Inheritance options
 - __De novo:__ De novo variants are identified only in the index and have not been inherited from the parents.
 - __Inherited dominant:__ In case of an inherited dominant variant, the variant of interested has been inherited by an equally affected parent.
 - __Homozygous recessive:__ Variant is identified in homozygous state in the index and in heterozygous state in both healthy parents.
